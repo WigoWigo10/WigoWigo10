@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="space-resize.gif" alt="Banner de Estrelas Cadentes" width="100%">
+</p>
+
 # Olá, eu sou o Higor! 👋
 
 Sou estudante de **Engenharia de Controle e Automação** atuando em Manaus, AM. Sou apaixonado por unir o mundo do hardware com software de alta performance, explorando desde a programação de baixo nível até a criação de interfaces modernas.
